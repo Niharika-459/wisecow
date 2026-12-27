@@ -1,0 +1,5 @@
+
+# TLS private files
+/tls/
+*.key
+*.crt
